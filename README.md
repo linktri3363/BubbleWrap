@@ -1,3 +1,7 @@
+> [!CAUTION]
+> # 🛑 DO NOT CONTACT ME IN GAME ABOUT THIRD-PARTY CONTENT OR ADD-ONS 🛑
+> **This means no tells, no party chat, no linkshell chat. Do not bring it up in game at all.**
+
 # BubbleWrap
 
 Windower 4 addon for FFXI Geomancers. Pick a lobby bubble for each job in your party, then put them all up with one click in the Odyssey Sheol Gaol lobby.
